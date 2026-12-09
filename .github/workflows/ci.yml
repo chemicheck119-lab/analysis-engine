@@ -27,7 +27,7 @@ jobs:
           cache: pip
 
       - name: 패키지와 테스트 의존성 설치
-        run: python -m pip install -e ".[dev]"
+        run: python -m pip install --constraint requirements-production.txt -e ".[dev]"
 
       - name: 단위·계약 테스트
         run: python -m pytest

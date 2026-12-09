@@ -1441,8 +1441,8 @@ def build_dashboard_bff_openapi() -> dict[str, Any]:
             "FE_Repository가 BE_Repository를 통해 모델 API를 안전하게 사용하는 "
             "계약입니다. 이 명세의 라우트는 llm FastAPI가 제공하지 않습니다."
         ),
-        openapi_version="3.1.0",
     )
+    application.openapi_version = "3.1.0"
 
     async def discover_substances(
         payload: DashboardMaterialDiscoveryRequest,
